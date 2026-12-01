@@ -115,6 +115,18 @@ Crescent Academy, Four Corners Montessori, Kingsbury Country Day, Keys Grace Aca
   Teaching & Learning said "So we amended our grant application, and it was approved" (1:03:33),
   after explaining that UFLI cost "closer to $10,000" against "more than $1 million" (1:01:32).
   Which award (2024-25 or 2025-26) was amended, and whether the amount changed, is [NOT FOUND].
+  **Added 2026-11-30, from the superintendent's Nov. 7, 2025 email reply to a Troy resident** (forwarded
+  to the site owner; screenshot `public/docs/2025-11-07-superintendent-35m-reply.png`): "While the
+  district was allocated about $1.1 million from the state's 35M literacy grant, the late release of the
+  grant and restrictions on approved materials did not align with Troy's instructional goals or adoption
+  timeline. As a result, we decided to not purse the purchase of UFLI with 35M funds." The award was not
+  paid on Troy's Dec. 22, 2025 report (pp. 33-35, Internet Archive copy) and was paid in full by the
+  Aug. 20, 2026 final report; the month is unknown (MDE doesn't keep the monthly reports). "About
+  $1.1 million" matches the 2024-25 award, so the sequence (dropped UFLI Nov. 2025, unpaid Dec. 2025,
+  amended and approved by Apr. 28, 2026, paid by Aug. 2026) points to the 2024-25 award as the one
+  amended. Still not documented. Troy's Jan. and Mar. 2026 budget amendments book other 2024-25
+  prior-year state aid (27l(4) $1,326,153; 27l(2) $1,784,862) but show no 35m line; not on the page
+  (grant money may be booked differently).
   The Apr. 28, 2026 workshop minutes (`M042826BdWkshp`, approved May 19) list "K-8 Reading Adoption
   Plan" with no detail, so the recording is the only record of the amendment. Attribution check
   (close-out, 11/19): the transcript gives both quotes (1:01:32, 1:03:33) to the presenter, who
@@ -154,7 +166,7 @@ Crescent Academy, Four Corners Montessori, Kingsbury Country Day, Keys Grace Aca
 
 1. Did Troy apply for 35j (Jan 26 – Feb 23, 2024)? If not, who decided and why?
 2. Why is the 2025-26 35m award unpaid as of Nov. 20, 2026?
-3. Which 35m award did Troy amend (it did, per the Apr. 28, 2026 workshop), and did the amount change?
+3. Which 35m award did Troy amend (it did, per the Apr. 28, 2026 workshop), and did the amount change? (11/30: the Nov. 7, 2025 email points to the 2024-25 award; not documented.)
 4. Will Troy apply for 35d in spring 2027?
 5. Status-report vs. MDE recipient counts (416/402 vs. 434/420): unexplained.
 

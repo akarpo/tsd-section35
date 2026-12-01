@@ -1,6 +1,6 @@
 # Handoff: start here
 
-Last updated **2026-11-19** (twice). The site is live and finished; nothing was left half-done.
+Last updated **2026-11-30** (35m email note; earlier passes 2026-11-19). The site is live and finished; nothing was left half-done.
 
 ## 2026-11-19: the `/history` page
 
@@ -43,6 +43,19 @@ documents are linked at `media.karpowitsch.org/troysd-boarddocs/...`; copies of 
 `sources/troy/`, and transcript excerpts with offsets are in `sources/troy/transcripts/`. The
 transcripts are machine-made: check the speaker against context before quoting (the public-comment
 speakers on 2025-06-03 are attributed to the chair), and keep the "[35m]"/"[UFLI]" brackets.
+
+## 2026-11-30: the district's Nov. 7, 2025 email on 35m
+
+A Troy resident forwarded the superintendent's Nov. 7, 2025 email reply to the site owner. It says the
+district was "allocated about $1.1 million" from 35m but "decided to not purse the purchase of UFLI with
+35M funds." Added to `#grant-35m`: a timeline entry (Nov. 7, 2025), a "district's response" note
+(`#district-response`) quoting the reply with a screenshot (`public/docs/2025-11-07-superintendent-35m-reply.png`,
+taken in Gmail; the resident's name and email are blacked out, and the resident's letter is cropped), and the
+documents list. Also new: Troy's **Dec. 22, 2025** payment report has no 35m line (Internet Archive copy,
+`sources/state-aid/ISD63-status-report-2025-12-22-Troy-p33-35.pdf`), so the $1,120,928 was paid
+between January and August 2026. The Nov. 20 timeline entry and question 5 now say the sequence points to
+the 2024-25 award as the one amended (not documented). `/history`'s 35m Troy note mentions the email.
+**Don't publish the resident's name or letter** without the owner saying the resident agreed.
 
 ## Pick up in five steps
 
@@ -103,7 +116,8 @@ speakers on 2025-06-03 are attributed to the chair), and keep the "[35m]"/"[UFLI
   Learning said "we amended our grant application, and it was approved" (video 1:03:33); the board
   approved the $1,093,710 Being a Reader purchase 7-0 on May 19, 2026. **Still unknown:** which award
   (2024-25 or 2025-26) was amended and whether the amount changed; MDE's lists record UFLI for both.
-  It is question 5 on the page.
+  It is question 5 on the page. The Nov. 7, 2025 email ("about $1.1 million"; dropped UFLI) points to
+  2024-25, and the page says so as an inference.
 - **Unexplained:** the status reports show 416 (FY2024) and 402 (FY2025) entities with a 35j line,
   vs. MDE's 434 and 420.
 - **From the research pass, not re-checked by hand:** the 35m and 35d appropriation history and HB
